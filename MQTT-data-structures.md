@@ -45,6 +45,7 @@
 `
 
 **example text command**
+
 `mosquitto_pub -h localhost -t "spi/reader/data/write" -m "{\"data\":[5, 3, 8, 10],\"sector\":15}"`
 
 ### `json i2c/display`
@@ -57,4 +58,5 @@
 }`
 
 **example text command**
+
 `mosquitto_pub -h localhost -t "i2c/display" -m "{\"cmd\":\"write\",\"text\":\"ahoj, zkouška\",\"font\":\"Arial-10\",\"pos_x\":10,\"pos_y\":2}"`
