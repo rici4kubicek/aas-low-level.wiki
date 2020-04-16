@@ -38,7 +38,7 @@
 
 **example text command**
 
-`mosquitto_pub -h localhost -t "spi/reader/data/write" -m "{\"data\":[5, 3, 8, 10],\"sector\":15}"`
+`mosquitto_pub -h localhost -t "spi/reader/data/write" -m "{\"write\":[{\"data\":[5,3,8,10],\"sector\":15}]}"`
 
 ### json `spi/reader/data/write` multiple sectors
 `
